@@ -10,7 +10,7 @@ jobs:
           python-version: "3.x"
       - name: Selftest
         run: python3 scripts/ste-lint-de.py --selftest
-      - name: "Nachher" examples pass the linter
+      - name: 'Nachher examples pass the linter'
         run: |
           awk '/^\*\*Nachher:\*\*/{f=1;next} f&&/^>/{sub(/^> ?/,"");print;next} {f=0}' examples/vorher-nachher.md \
             | python3 scripts/ste-lint-de.py
