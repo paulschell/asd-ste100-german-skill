@@ -1,0 +1,8 @@
+{
+  "name": "asd-ste100-de",
+  "description": "Rewrite ambiguous German into simplified technical German, adapted from ASD-STE100",
+  "version": "0.1.0",
+  "author": { "name": "paulschell" },
+  "repository": "https://github.com/paulschell/asd-ste100-german-skill",
+  "license": "MIT"
+}

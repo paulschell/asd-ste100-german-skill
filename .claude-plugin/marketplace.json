@@ -1,0 +1,11 @@
+{
+  "name": "asd-ste100-german-skill",
+  "description": "The asd-ste100-de skill as a Claude Code plugin",
+  "owner": { "name": "paulschell" },
+  "plugins": [
+    {
+      "name": "asd-ste100-de",
+      "source": "./"
+    }
+  ]
+}
